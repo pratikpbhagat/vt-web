@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernweh — Premium Campervan Rentals for the Long Way Round</title>
+  <meta name="description" content="Fully-equipped campervans, mechanically inspected and provisioned before every handover. Reserve by the night, the week, or the season.">
+  <meta property="og:title" content="Fernweh — Premium Campervan Rentals">
+  <meta property="og:description" content="A home with a horizon. Fully-equipped, inspected campervans for the long way round.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="wordmark">FERN<span>WEH</span></a>
+    <ul class="nav-links">
+      <li><a href="#fleet">Fleet</a></li>
+      <li><a href="#routes">Routes</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#proof">Reviews</a></li>
+    </ul>
+    <a href="fleet-atlas.html#availability" class="nav-cta">Check availability</a>
+  </div>
+</header>
+
+<section class="hero">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <div class="hero-eyebrow-row">
+      <span class="rule"></span>
+      <span class="eyebrow">Overland campervan rentals</span>
+    </div>
+    <h1>A home with a horizon.</h1>
+    <p class="hero-lede">Fully-equipped campervans, mechanically inspected and provisioned before every handover. Reserve by the night, the week, or the season &mdash; and drive off with a full tank and a clean logbook.</p>
+    <div class="hero-ctas">
+      <a href="fleet-atlas.html#availability" class="btn-primary">Check availability</a>
+      <a href="#fleet" class="btn-ghost-light">See the fleet &rarr;</a>
+    </div>
+    <div class="gauges">
+      <div class="gauge">
+        <div class="gauge-value tnum"><span class="count" data-target="128">0</span></div>
+        <div class="gauge-label">Vans in rotation</div>
+      </div>
+      <div class="gauge">
+        <div class="gauge-value tnum"><span class="count" data-target="46">0</span></div>
+        <div class="gauge-label">Mapped routes</div>
+      </div>
+      <div class="gauge">
+        <div class="gauge-value tnum"><span class="count" data-target="24">0</span><span class="unit">hr</span></div>
+        <div class="gauge-label">Roadside coverage</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" id="trust">
+  <div class="wrap">
+    <div class="trust-item reveal">
+      <span class="eyebrow">Inspected</span>
+      <p>Every van clears a 42-point mechanical check before it's handed to you &mdash; not just an oil top-up.</p>
+    </div>
+    <div class="trust-item reveal">
+      <span class="eyebrow">Insured</span>
+      <p>Comprehensive cover is built into the nightly rate. No separate policy to arrange, no fine print to chase.</p>
+    </div>
+    <div class="trust-item reveal">
+      <span class="eyebrow">Provisioned</span>
+      <p>Water tank full, gas connected, kitchen stocked with the basics. You start driving, not setting up.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fleet">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The fleet</span>
+        <h2>Three builds, one standard.</h2>
+      </div>
+      <p>Every van below is maintained to the same spec &mdash; the difference is size, drivetrain, and how far off the grid you plan to go.</p>
+    </div>
+    <div class="van-grid fleet-grid">
+      <div class="van-card reveal">
+        <canvas class="van-canvas" data-van="scout"></canvas>
+        <div class="van-name">The Scout</div>
+        <p class="van-desc">Compact and narrow-lane capable &mdash; built for switchbacks and hill roads a bigger van won't clear.</p>
+        <dl class="van-specs">
+          <dt>Sleeps</dt><dd>2</dd>
+          <dt>Length</dt><dd>4.9 m</dd>
+          <dt>Drivetrain</dt><dd>4x2</dd>
+          <dt>Kitchen</dt><dd>2-burner</dd>
+        </dl>
+        <div class="van-foot">
+          <div class="van-price tnum">&#8377;6,400 <span class="per">/ night</span></div>
+          <a href="fleet-scout.html" class="van-link">View build &rarr;</a>
+        </div>
+      </div>
+      <div class="van-card reveal">
+        <canvas class="van-canvas" data-van="longhaul"></canvas>
+        <div class="van-name">The Longhaul</div>
+        <p class="van-desc">Longer wheelbase, four real berths, and enough storage for a family's worth of gear.</p>
+        <dl class="van-specs">
+          <dt>Sleeps</dt><dd>4</dd>
+          <dt>Length</dt><dd>6.2 m</dd>
+          <dt>Drivetrain</dt><dd>4x2</dd>
+          <dt>Kitchen</dt><dd>3-burner + oven</dd>
+        </dl>
+        <div class="van-foot">
+          <div class="van-price tnum">&#8377;8,900 <span class="per">/ night</span></div>
+          <a href="fleet-longhaul.html" class="van-link">View build &rarr;</a>
+        </div>
+      </div>
+      <div class="van-card reveal">
+        <canvas class="van-canvas" data-van="atlas"></canvas>
+        <div class="van-name">The Atlas</div>
+        <p class="van-desc">The flagship &mdash; solar bank, off-grid shower, and 4x4 for the routes that stop being roads.</p>
+        <dl class="van-specs">
+          <dt>Sleeps</dt><dd>4</dd>
+          <dt>Length</dt><dd>6.5 m</dd>
+          <dt>Drivetrain</dt><dd>4x4</dd>
+          <dt>Power</dt><dd>400W solar</dd>
+        </dl>
+        <div class="van-foot">
+          <div class="van-price tnum">&#8377;12,200 <span class="per">/ night</span></div>
+          <a href="fleet-atlas.html" class="van-link">View build &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="route-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps to a full tank.</h2>
+      </div>
+      <p>No showroom visit required. The whole booking runs from your phone, start to handover.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-rail"></div>
+        <div class="step-num tnum">01</div>
+        <h3>Choose your dates</h3>
+        <p>Pick a van and a window. Live availability, no waitlist &mdash; if it shows open, it's yours.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-rail"></div>
+        <div class="step-num tnum">02</div>
+        <h3>Configure the build</h3>
+        <p>Add a bike rack, a second camp kitchen, extra bedding for kids &mdash; priced per item, nothing bundled.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-rail"></div>
+        <div class="step-num tnum">03</div>
+        <h3>Confirm and go</h3>
+        <p>A 20-minute handover walkthrough at pickup, then the keys, the logbook, and the road.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">From the logbook</span>
+        <h2>What the last trip looked like.</h2>
+      </div>
+      <p>Pulled from actual handover logs &mdash; not submitted reviews.</p>
+    </div>
+    <div class="logbook">
+      <div class="entry reveal">
+        <blockquote>&ldquo;Took the Atlas up to Spiti in October. The solar bank ran our fridge and lights for four days without once starting the engine for power.&rdquo;</blockquote>
+        <div class="entry-meta">
+          <span><strong>Ananya R.</strong> &middot; Delhi</span>
+          <span class="tnum">Atlas &middot; 9 nights</span>
+        </div>
+      </div>
+      <div class="entry reveal">
+        <blockquote>&ldquo;The Scout fit roads our SUV wouldn't have. Handover took eighteen minutes and every button was labelled &mdash; no manual hunting at 6am.&rdquo;</blockquote>
+        <div class="entry-meta">
+          <span><strong>Rohan K. &amp; family</strong> &middot; Bengaluru</span>
+          <span class="tnum">Scout &middot; 4 nights</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="routes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Mapped routes</span>
+        <h2>Where people actually take these.</h2>
+      </div>
+      <p>Distances and drive times logged from real handovers, not estimates.</p>
+    </div>
+    <div class="routes-list reveal">
+      <div class="route-row">
+        <div class="route-name">Leh &ndash; Manali Highway</div>
+        <div class="route-meta tnum">479 km</div>
+        <div class="route-meta tnum">2&ndash;3 days</div>
+        <a href="booking.html" class="route-arrow">Plan this &rarr;</a>
+      </div>
+      <div class="route-row">
+        <div class="route-name">Spiti Valley Circuit</div>
+        <div class="route-meta tnum">412 km</div>
+        <div class="route-meta tnum">4&ndash;5 days</div>
+        <a href="booking.html" class="route-arrow">Plan this &rarr;</a>
+      </div>
+      <div class="route-row">
+        <div class="route-name">Coastal Karnataka Loop</div>
+        <div class="route-meta tnum">560 km</div>
+        <div class="route-meta tnum">3&ndash;4 days</div>
+        <a href="booking.html" class="route-arrow">Plan this &rarr;</a>
+      </div>
+      <div class="route-row">
+        <div class="route-name">Rann of Kutch Run</div>
+        <div class="route-meta tnum">330 km</div>
+        <div class="route-meta tnum">2 days</div>
+        <a href="booking.html" class="route-arrow">Plan this &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="wordmark">FERN<span>WEH</span></a>
+        <p class="footer-tag">Campervans, provisioned for the long way round. Based out of Bengaluru, running routes across the south and the Himalaya.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Fleet</h4>
+        <ul>
+          <li><a href="fleet-scout.html">The Scout</a></li>
+          <li><a href="fleet-longhaul.html">The Longhaul</a></li>
+          <li><a href="fleet-atlas.html">The Atlas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#trust">Insurance &amp; roadside</a></li>
+          <li><a href="#proof">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@fernweh.co.in">hello@fernweh.co.in</a></li>
+          <li><a href="tel:+918045671200">+91 80 4567 1200</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Fernweh Overland Pvt. Ltd.</span>
+      <span>Registered &amp; insured across Karnataka, Himachal &amp; Ladakh</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/base.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

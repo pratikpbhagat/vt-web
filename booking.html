@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve Your Van — Fernweh</title>
+  <meta name="description" content="Book your Fernweh campervan — pick your dates and depot, configure add-ons, and confirm in four steps.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/booking.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="wordmark">FERN<span>WEH</span></a>
+    <a href="index.html" class="exit-link">Save &amp; exit</a>
+  </div>
+</header>
+
+<div class="progress">
+  <div class="wrap">
+    <div class="rail" id="rail" role="tablist" aria-label="Booking steps"></div>
+  </div>
+</div>
+
+<main class="booking-main">
+  <div class="wrap layout">
+    <div class="panel" id="panel"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sb-head">
+        <canvas id="sbVanCanvas"></canvas>
+        <div>
+          <div class="sb-name">Loading&hellip;</div>
+          <div class="sb-sub">&nbsp;</div>
+        </div>
+      </div>
+      <div class="sb-rows" id="sbRows"></div>
+      <div class="sb-row total"><span>Total</span><span class="tnum" id="sbGrandTotal">&#8377;0</span></div>
+      <div class="sb-foot">
+        <button class="btn-primary" id="sbContinueBtn">Continue</button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<script src="assets/js/base.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>
